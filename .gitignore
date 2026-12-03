@@ -1,0 +1,44 @@
+# User data, logs, and local state
+Data/
+**/history.jsonl
+**/*.log
+**/*.db
+**/*.sqlite*
+**/*.bak
+**/*_backup
+**/*_backup.*
+
+# Local proxy configuration and credentials
+**/config.yaml
+**/config.yml
+**/config.json
+**/client.yaml
+**/*.env
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*secret*
+**/*token*
+
+# Third-party binaries and generated data
+*.exe
+*.dll
+*.dat
+*.mmdb
+*.db
+*.pb
+*.pbtxt
+*.zip
+*.7z
+*.rar
+*.ttf
+*.otf
+
+# OS/editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
